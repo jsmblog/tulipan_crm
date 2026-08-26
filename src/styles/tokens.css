@@ -1,0 +1,81 @@
+:root {
+  --color-fondo: #f7f4ef;
+  --color-panel: #ffffff;
+  --color-texto: #2b2420;
+  --color-texto-suave: #6b5f56;
+  --color-borde: #e6ddce;
+  --color-ciruela: #6e2a3d;
+  --color-tulipan: #d46a82;
+  --color-salvia: #7c8a6b;
+  --color-mostaza: #d9a441;
+  --color-peligro: #b3432f;
+
+  --fuente-display: 'Fraunces', 'Georgia', serif;
+  --fuente-texto: 'Karla', 'Segoe UI', sans-serif;
+  --radio-borde: 12px;
+  --sombra-suave: 0 10px 24px -16px rgba(43, 36, 32, 0.4);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-fondo);
+  color: var(--color-texto);
+  font-family: var(--fuente-texto);
+}
+
+h1, h2, h3 {
+  font-family: var(--fuente-display);
+  color: var(--color-ciruela);
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+input, select, textarea {
+  font-family: inherit;
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  border: 1.5px solid transparent;
+  transition: transform 0.15s ease;
+}
+
+.boton:hover {
+  transform: translateY(-1px);
+}
+
+.boton-primario {
+  background-color: var(--color-ciruela);
+  color: #fff;
+}
+
+.boton-secundario {
+  background-color: transparent;
+  border-color: var(--color-borde);
+  color: var(--color-texto);
+}
+
+.boton-peligro {
+  background-color: transparent;
+  border-color: var(--color-peligro);
+  color: var(--color-peligro);
+}
+
+.boton-pequeno {
+  padding: 7px 14px;
+  font-size: 0.8rem;
+}
